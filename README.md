@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Chat Application with Mistral AI
 
-## Getting Started
+A modern chat application built with Next.js 15 and powered by Mistral AI's public API. Features a clean, responsive interface with real-time messaging capabilities.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- 💬 Real-time chat interface with Mistral AI
+- 🎨 Beautiful UI with Tailwind CSS
+- ⚡ Built with Next.js 15 and TypeScript
+- 📱 Responsive design for all devices
+- 🔄 Loading indicators and error handling
+- 🕐 Message timestamps
+
+## Prerequisites
+
+- Node.js 18+ 
+- npm, yarn, pnpm, or bun
+- Mistral AI API key
+
+## Setup
+
+1. **Clone and install dependencies:**
+   ```bash
+   npm install
+   ```
+
+2. **Set up environment variables:**
+   ```bash
+   cp .env.example .env.local
+   ```
+   
+   Edit `.env.local` and add your Mistral AI API key:
+   ```env
+   MISTRAL_API_KEY=your_mistral_api_key_here
+   ```
+   
+   Get your API key from [Mistral AI Console](https://console.mistral.ai/)
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser:**
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+## Usage
+
+1. Enter your message in the text area at the bottom
+2. Press Enter or click the Send button
+3. Wait for Mistral AI to respond
+4. Continue the conversation!
+
+## Project Structure
+
+```
+├── src/
+│   ├── app/
+│   │   ├── api/chat/route.ts    # Mistral AI API endpoint
+│   │   ├── page.tsx             # Main chat interface
+│   │   └── layout.tsx           # App layout
+│   └── ...
+├── .env.example                 # Environment variables template
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## API Endpoints
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `POST /api/chat` - Send message to Mistral AI and receive response
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Technologies Used
 
-## Learn More
+- **Framework:** Next.js 15 with App Router
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **AI:** Mistral AI API
+- **Icons:** Lucide React
 
-To learn more about Next.js, take a look at the following resources:
+## Build and Deploy
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+# Build for production
+npm run build
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Start production server
+npm start
+```
 
-## Deploy on Vercel
+## Contributing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+This project is open source and available under the MIT License.
